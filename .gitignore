@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+voicekhata.db
+*.db
+.streamlit/
+ngrok.exe
+*.log
+venv/
+.venv/

@@ -1,0 +1,11 @@
+Date,Transaction ID,Transaction Type,Amount,Description
+30/03/2026,T001,Debit,120.0,Milk - Amul Dairy
+30/03/2026,T002,Debit,850.0,Electricity Bill - BSES
+29/03/2026,T003,Debit,200.0,Atta 10kg - Wholesale
+29/03/2026,T004,Credit,500.0,Payment received - Customer
+28/03/2026,T005,Debit,80.0,Auto Rickshaw fare
+28/03/2026,T006,Debit,300.0,Helper wages
+26/03/2026,T007,Debit,150.0,Sugar 5kg
+26/03/2026,T008,Debit,60.0,Gas cylinder
+24/03/2026,T009,Credit,200.0,Refund - cancelled order
+23/03/2026,T010,Debit,500.0,Shop rent partial

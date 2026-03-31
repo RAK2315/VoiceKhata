@@ -1,0 +1,16 @@
+streamlit>=1.32.0
+openai>=1.0.0
+openai-whisper
+plotly
+reportlab
+pandas
+sounddevice
+scipy
+langdetect
+numpy
+twilio
+fastapi
+uvicorn
+python-multipart
+requests
+python-dotenv
